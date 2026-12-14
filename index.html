@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Raycast 3D Engine</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="view"></canvas>
+  <canvas id="minimap" title="Click cells to edit map"></canvas>
+  <div class="hud">
+    <div id="stats"></div>
+    <label>Fog <input id="fog" type="range" min="4" max="20" value="11" /></label>
+    <span>WASD/Arrows move · Q/E strafe · Click view for mouse look · M minimap · Click minimap to edit walls</span>
+  </div>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>

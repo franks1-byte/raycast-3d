@@ -1,0 +1,11 @@
+{
+  "name": "raycast-3d",
+  "version": "1.0.0",
+  "description": "3D DDA raycasting engine with procedural textures, z-buffer sprites, distance fog, and live map editor.",
+  "type": "module",
+  "scripts": {
+    "start": "npx --yes serve .",
+    "test": "node --test test/"
+  },
+  "license": "MIT"
+}
